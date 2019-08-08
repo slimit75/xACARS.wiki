@@ -1,0 +1,1 @@
+"Python" is a registered trademark of the Python Software Foundation
