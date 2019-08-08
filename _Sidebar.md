@@ -1,6 +1,6 @@
 ## Getting Started
 ### To be created
-Requirements
+Running xACARS
 
 Adding & Editing an airline
 
