@@ -6,4 +6,5 @@ xACARS is an ACARS system developed for phpVMS 7 that is in a early stage of dev
 - FSX or P3D
   - FSUIPC (Free)
 - X-Plane
-  - XPUIPC
+  - XPUIPC (For now)
+  - FlyWithLua (For future versions)
