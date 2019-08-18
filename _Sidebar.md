@@ -2,7 +2,7 @@
 ### To be created
 Running xACARS
 
-Adding & Editing an airline
+Adding, Editing, and Removing an airline
 
 Logging in
 
