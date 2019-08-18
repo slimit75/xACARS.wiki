@@ -4,8 +4,7 @@
 * Running xACARS
 * Adding, Editing, and Removing an airline
 * Setting up a flight
-
-Flying a flight and submitting the PIREP
+* Flying a flight and submitting the PIREP
 ## Issues & Fixes
 ### To be created
 * Cant log in?
