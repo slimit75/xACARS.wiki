@@ -7,5 +7,4 @@ The installer will have the capability to install these.
 - FSX or P3D
   - FSUIPC (Free)
 - X-Plane
-  - XPUIPC (For now)
-  - FlyWithLua NG (Next Generation) (For future versions)
+  - FlyWithLua NG (Next Generation)
