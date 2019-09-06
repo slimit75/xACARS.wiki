@@ -1,5 +1,5 @@
 ## Getting Started
-Installing & Running xACARS
+[Installing & Running xACARS](https://github.com/slimit75/xACARS/wiki/Installing-xACARS)
 
 Adding, Editing, and Removing an airline
 
