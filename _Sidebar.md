@@ -16,3 +16,5 @@ No simulator connection?
 Other error? 
 ## Other
 Changing the settings
+
+[C# Rewrite Changes](https://github.com/slimit75/xACARS/wiki/Python-to-C%23-Changes)
